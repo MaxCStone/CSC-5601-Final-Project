@@ -1,2 +1,5 @@
 # CSC-5601-Final-Project
-There is one other file in the repo go look at that one (run it in a jupytr Notebook with Keras and TensorFlow installed on you system)
+The code for the Siamese Neural Network and other comparisons 
+involving it are in "Siamese Network.ipynb".
+
+The requirements are stored in requirements.txt
